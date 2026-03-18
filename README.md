@@ -1,4 +1,4 @@
-# esp_i2c_master
+# es-i2c-master
 
 Runtime-ready skeleton for generic I2C master probing and device bring-up.
 
